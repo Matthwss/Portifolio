@@ -1,231 +1,130 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Portfólio de Matheus Aguiar, técnico de suporte de TI com foco em sistemas, automação e melhoria de processos.">
-  <title>Matheus Aguiar | Suporte de TI e Automação</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matheus Aguiar — Portfólio</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body id="inicio">
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio">
-        <span class="brand-mark" aria-hidden="true">MA</span>
-        Matheus Aguiar
-      </a>
-
-      <nav class="site-nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#experiencia">Experiência</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#projetos">Projetos</a>
-        <a class="nav-contact" href="#contato">Contato</a>
-      </nav>
-    </div>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Matheus</div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
   </header>
 
-  <main id="conteudo" tabindex="-1">
-    <section class="hero" aria-labelledby="titulo">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <p class="availability">Disponível para novos desafios</p>
-          <h1 id="titulo">Melhoria de processos <span>e automação.</span></h1>
-          <p class="hero-description">Profissional de suporte de TI com foco em sistemas, automação e atendimento remoto.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projetos">Ver projetos</a>
-            <a class="button button-outline" href="#contato">Entrar em contato</a>
+  <main>
+    <div class="hero">
+      <div class="hero-top">
+        <img class="avatar" src="foto.jpg" alt="Foto de Matheus Aguiar">
+        <p class="tag">Suporte de TI · Disponível para novos desafios</p>
+      </div>
+      <h1>Melhoria de processos<br><span>e automatização.</span></h1>
+      <p class="lead">Profissional de suporte de TI com foco em sistemas, automação e atendimento remoto.</p>
+      <div class="cta">
+        <a class="btn" href="#contato">Entrar em contato</a>
+        <a class="btn ghost" href="#projetos">Ver projetos</a>
+      </div>
+    </div>
+
+    <section id="sobre" class="about">
+      <h2>Sobre</h2>
+      <p>Sou técnico de suporte de TI na Cassol Pré-Fabricados. Comecei como estagiário e hoje atuo com suporte, sistemas e automação, criando ferramentas com código e IA para reduzir trabalho repetitivo no dia a dia da equipe.</p>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Suporte e infraestrutura</h3>
+          <div class="skills">
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>Suporte N1/N2/N3</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>Redes</span>
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/windows8/windows8-original.svg" alt="" width="16" height="16" loading="lazy" onerror="this.remove()">Windows</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Active Directory</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>Equipamentos e licenças</span>
           </div>
         </div>
-
-        <figure class="portrait">
-          <img src="foto.jpg" alt="Retrato de Matheus Aguiar" width="600" height="600" fetchpriority="high">
-          <figcaption>
-            <strong>Matheus Aguiar</strong>
-            <span>Técnico de suporte de TI</span>
-          </figcaption>
-        </figure>
+        <div class="skill-group">
+          <h3>Linguagens e desenvolvimento</h3>
+          <div class="skills">
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="16" height="16" loading="lazy" onerror="this.remove()">Python</span>
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="16" height="16" loading="lazy" onerror="this.remove()">JavaScript</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>Front-end</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Banco de dados e infraestrutura de software</h3>
+          <div class="skills">
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>Banco de dados</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>SQL</span>
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="16" height="16" loading="lazy" onerror="this.remove()">Docker</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Sistemas e automação</h3>
+          <div class="skills">
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>ERP</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.7-.9l-.8-1.2A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>SharePoint</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg>Automação e melhorias com IA</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <div class="container main-content">
-      <div class="profile-grid">
-        <section id="sobre" aria-labelledby="titulo-sobre">
-          <h2 id="titulo-sobre">Sobre mim</h2>
-          <p class="about-copy">Sou técnico de suporte de TI na Cassol Pré-Fabricados. Comecei como estagiário e hoje atuo com suporte, sistemas e automação, criando ferramentas com código e IA para reduzir trabalho repetitivo no dia a dia da equipe.</p>
-        </section>
-
-        <section id="experiencia" aria-labelledby="titulo-experiencia">
-          <h2 id="titulo-experiencia">Experiência</h2>
-          <ol class="timeline">
-            <li>
-              <h3>Técnico de Suporte</h3>
-              <p>Cassol Pré-Fabricados</p>
-              <span class="timeline-date"><time datetime="2026-10">10/2026</time> – atual</span>
-            </li>
-            <li>
-              <h3>Estagiário de TI</h3>
-              <p>Cassol Pré-Fabricados</p>
-              <span class="timeline-date"><time datetime="2026-07">07/2026</time> – <time datetime="2026-09">09/2026</time></span>
-            </li>
-          </ol>
-        </section>
+    <section id="experiencia">
+      <h2>Experiência</h2>
+      <div>
+        <div class="row"><span>Técnico de Suporte · Cassol Pré-Fabricados</span><small>10/2026 — Hoje</small></div>
+        <div class="row"><span>Estagiário de TI · Cassol Pré-Fabricados</span><small>07/2026 — 09/2026</small></div>
       </div>
+    </section>
 
-      <section class="content-section" id="habilidades" aria-labelledby="titulo-habilidades">
-        <h2 id="titulo-habilidades">Habilidades</h2>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Suporte e infraestrutura</h3>
-            <ul class="tag-list">
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>
-                </svg>
-                Suporte N1/N2/N3
-              </li>
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <rect x="16" y="16" width="6" height="6" rx="1"/>
-                  <rect x="2" y="16" width="6" height="6" rx="1"/>
-                  <rect x="9" y="2" width="6" height="6" rx="1"/>
-                  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/>
-                </svg>
-                Redes
-              </li>
-              <li>
-                <img class="skill-icon" src="assets/skills/windows.svg" alt="" width="17" height="17">
-                Windows
-              </li>
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
-                  <circle cx="9" cy="7" r="4"/>
-                </svg>
-                Active Directory
-              </li>
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <rect x="3" y="4" width="18" height="12" rx="2"/>
-                  <path d="M2 20h20"/>
-                </svg>
-                Equipamentos e licenças
-              </li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3>Linguagens e desenvolvimento</h3>
-            <ul class="tag-list">
-              <li>
-                <img class="skill-icon" src="assets/skills/python.svg" alt="" width="17" height="17">
-                Python
-              </li>
-              <li>
-                <img class="skill-icon" src="assets/skills/javascript.svg" alt="" width="17" height="17">
-                JavaScript
-              </li>
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <rect x="3" y="3" width="18" height="18" rx="2"/>
-                  <path d="M3 9h18M9 21V9"/>
-                </svg>
-                Front-end
-              </li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3>Banco de dados e infraestrutura de software</h3>
-            <ul class="tag-list">
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                  <path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/>
-                </svg>
-                Banco de dados
-              </li>
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="m4 5 6 6-6 6m8 2h8"/>
-                </svg>
-                SQL
-              </li>
-              <li>
-                <img class="skill-icon" src="assets/skills/docker.svg" alt="" width="17" height="17">
-                Docker
-              </li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3>Sistemas e automação</h3>
-            <ul class="tag-list">
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/>
-                </svg>
-                ERP
-              </li>
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.7-.9l-.8-1.2A2 2 0 0 0 7.9 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/>
-                </svg>
-                SharePoint
-              </li>
-              <li>
-                <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/>
-                </svg>
-                Automação e melhorias com IA
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section" id="projetos" aria-labelledby="titulo-projetos">
-        <h2 id="titulo-projetos">Projetos</h2>
-        <article class="project">
-          <div class="project-content">
-            <h3>Gerador de Termos</h3>
-            <p>Gera termos a partir de modelos do Word ou do PowerPoint e atualiza o documento com as informações fornecidas.</p>
-            <ul class="tag-list" aria-label="Formatos compatíveis">
-              <li>Word</li>
-              <li>PowerPoint</li>
-            </ul>
-            <a class="text-link" href="https://github.com/Matthwss/Term-and-Welcome-Generator">Ver repositório no GitHub</a>
-          </div>
-
-          <div class="project-visual">
-            <div class="workflow">
-              <h4>Como funciona</h4>
-              <ol>
-                <li>Selecionar o modelo</li>
-                <li>Preencher as informações</li>
-                <li>Gerar o termo</li>
-              </ol>
-            </div>
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="projects">
+        <article class="project featured">
+          <h3>Carga 3D</h3>
+          <p class="subtitle">Planejamento de cargas para transporte rodoviário</p>
+          <p>Aplicação que simula o carregamento de caminhões a partir das medidas da caçamba, das dimensões das caixas e do limite de peso do veículo.</p>
+          <ul class="features">
+            <li>Planejamento automático e manual, com validação de encaixe e de peso</li>
+            <li>Vista 2D e 3D com indicadores de peso, ocupação e distribuição por eixo</li>
+            <li>Importação de pedidos em CSV ou Excel e ordem de entrega por paradas</li>
+            <li>Rotas para caminhão com distância e tempo estimado</li>
+            <li>Romaneio em PDF e histórico de planos por conta de usuário</li>
+          </ul>
+          <h4>Linguagens</h4>
+          <div class="skills"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+          <h4>Ferramentas e bibliotecas</h4>
+          <div class="skills"><span>Streamlit</span><span>Plotly</span><span>SQLite</span><span>openpyxl</span><span>ReportLab</span><span>openrouteservice</span><span>OpenAI Codex</span></div>
+          <p class="note">O OpenAI Codex foi usado como apoio na implementação, na revisão do código e nos testes.</p>
+          <div class="shots">
+            <a class="wide" href="img/carga3d-planejador.jpg" target="_blank" rel="noopener"><img src="img/carga3d-planejador.jpg" alt="Tela do planejador de carga com modelos de caixa, dados da caçamba e vista 3D da carga" loading="lazy"></a>
+            <a href="img/carga3d-vista-3d.jpg" target="_blank" rel="noopener"><img src="img/carga3d-vista-3d.jpg" alt="Vista 3D da carga com camadas coloridas e ajustes do arranjo" loading="lazy"></a>
+            <a href="img/carga3d-rota.jpg" target="_blank" rel="noopener"><img src="img/carga3d-rota.jpg" alt="Tela de rota de entrega com mapa e resumo da carga planejada" loading="lazy"></a>
           </div>
         </article>
-      </section>
+        <article class="project soon">
+          <h3>Próximo projeto</h3>
+          <p>Espaço reservado. Troque este texto pelo nome e pela descrição do próximo projeto.</p>
+        </article>
+      </div>
+    </section>
 
-      <section class="contact" id="contato" aria-labelledby="titulo-contato">
-        <div>
-          <h2 id="titulo-contato">Contato</h2>
-          <p>Vamos conversar?</p>
-        </div>
-        <div class="contact-actions">
-          <a class="button contact-button" href="mailto:matheuspcaguiardacosta@gmail.com"><span>matheuspcaguiardacosta@<wbr>gmail.com</span></a>
-          <a class="button contact-button contact-social" href="https://www.linkedin.com/in/matheus-aguiar-43703b279/">LinkedIn</a>
-          <a class="button contact-button contact-social" href="https://github.com/Matthwss">GitHub</a>
-        </div>
-      </section>
-    </div>
+    <section id="contato">
+      <h2>Contato</h2>
+      <p style="margin:0">Vamos conversar? <a href="mailto:matheuspcaguiardacosta@gmail.com" style="color:var(--accent)">matheuspcaguiardacosta@gmail.com</a></p>
+    </section>
   </main>
 
-  <footer class="container site-footer">
-    <span>© Matheus Aguiar</span>
-    <a class="text-link" href="https://github.com/Matthwss">GitHub</a>
-  </footer>
+  <footer><span>© Matheus Aguiar</span><span><a href="#">LinkedIn</a> · <a href="https://github.com/Matthwss">GitHub</a></span></footer>
+</div>
 </body>
 </html>

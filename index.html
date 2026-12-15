@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Matheus Aguiar — Portfólio</title>
+<title>Matheus Aguiar — Suporte de TI e automação com Python</title>
+<meta name="description" content="Portfólio de Matheus Aguiar. Conheça meus projetos em Python para controle de estoque, planejamento de cargas e análise de dados.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <header>
     <div class="logo">Matheus</div>
-    <nav>
+    <nav aria-label="Navegação principal">
       <a href="#sobre">Sobre</a>
       <a href="#habilidades">Habilidades</a>
       <a href="#experiencia">Experiência</a>
@@ -23,13 +24,13 @@
     <div class="hero">
       <div class="hero-top">
         <img class="avatar" src="foto.jpg" alt="Foto de Matheus Aguiar">
-        <p class="tag">Suporte de TI · Disponível para novos desafios</p>
+        <p class="tag">Matheus Aguiar · Disponível para novos desafios</p>
       </div>
-      <h1>Melhoria de processos<br><span>e automatização.</span></h1>
-      <p class="lead">Profissional de suporte de TI com foco em sistemas, automação e atendimento remoto.</p>
+      <h1>Suporte de TI<br><span>e automação com Python</span></h1>
+      <p class="lead">Atendo usuários, dou suporte a sistemas e desenvolvo ferramentas para controlar equipamentos e automatizar a geração de documentos.</p>
       <div class="cta">
-        <a class="btn" href="#contato">Entrar em contato</a>
-        <a class="btn ghost" href="#projetos">Ver projetos</a>
+        <a class="btn" href="#projetos">Ver projetos</a>
+        <a class="btn ghost" href="#contato">Entrar em contato</a>
       </div>
     </div>
 
@@ -60,9 +61,9 @@
           </div>
         </div>
         <div class="skill-group">
-          <h3>Banco de dados e infraestrutura de software</h3>
+          <h3>Dados e infraestrutura</h3>
           <div class="skills">
-            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>Banco de dados</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>SQLite</span>
             <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>SQL</span>
             <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="16" height="16" loading="lazy" onerror="this.remove()">Docker</span>
           </div>
@@ -89,7 +90,7 @@
     <section id="projetos">
       <h2>Projetos</h2>
       <div class="projects">
-        <article class="project featured">
+        <article class="project featured" id="carga-3d">
           <h3>Carga 3D</h3>
           <p class="subtitle">Planejamento de cargas para transporte rodoviário</p>
           <p>Aplicação que simula o carregamento de caminhões a partir das medidas da caçamba, das dimensões das caixas e do limite de peso do veículo.</p>
@@ -111,9 +112,19 @@
             <a href="carga3d-rota.jpg" target="_blank" rel="noopener"><img src="carga3d-rota.jpg" alt="Tela de rota de entrega com mapa e resumo da carga planejada" loading="lazy"></a>
           </div>
         </article>
-        <article class="project soon">
-          <h3>Próximo projeto</h3>
-          <p>Espaço reservado. Troque este texto pelo nome e pela descrição do próximo projeto.</p>
+        <article class="project" id="estoque">
+          <h3>Controle de estoque de equipamentos</h3>
+          <p class="subtitle">Aplicativo de desktop para registrar entradas e consultar saldos</p>
+          <p>Quando chegam novos equipamentos, a equipe pode localizar o item pelo nome ou código, informar a quantidade recebida e conferir o saldo atualizado na mesma tela. O aplicativo salva os dados em um banco local.</p>
+          <div class="skills"><span>Python</span><span>Tkinter</span><span>SQLite</span></div>
+          <a class="link" href="https://github.com/Matthwss/inventory-system">Ver código e exemplo de entrada no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project" id="regressao">
+          <h3>Regressão linear simples</h3>
+          <p class="subtitle">Visualização e previsão a partir de pares de dados</p>
+          <p>O programa recebe pares de valores pelo terminal, ajusta uma reta e mostra os pontos e a reta no mesmo gráfico. A equação e o R² ajudam a interpretar o ajuste antes de estimar um novo valor.</p>
+          <div class="skills"><span>Python</span><span>NumPy</span><span>scikit-learn</span><span>Matplotlib</span></div>
+          <a class="link" href="https://github.com/Matthwss/Regress-o-linear-em-python">Ver código e exemplo de previsão no GitHub <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </section>
@@ -124,7 +135,7 @@
     </section>
   </main>
 
-  <footer><span>© Matheus Aguiar</span><span><a href="#">LinkedIn</a> · <a href="https://github.com/Matthwss">GitHub</a></span></footer>
+  <footer><span>© Matheus Aguiar</span><span><a href="https://github.com/Matthwss">GitHub</a></span></footer>
 </div>
 </body>
 </html>

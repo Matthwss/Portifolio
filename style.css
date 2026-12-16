@@ -120,7 +120,7 @@ section{
     border-top:1px solid var(--line);
     padding:40px 0;
     display:grid;
-    grid-template-columns:160px 1fr;
+    grid-template-columns:160px minmax(0,1fr);
     gap:24px
 }
 section h2{
@@ -169,7 +169,7 @@ footer a{
 }
 
 @media(max-width:640px){
-    section{grid-template-columns:1fr;
+    section{grid-template-columns:minmax(0,1fr);
         gap:12px}nav{gap:16px}
 }
 /* ---- Novidades: foto, grupos de habilidades, projetos ---- */
@@ -182,7 +182,7 @@ footer a{
 .skill-groups{display:grid;gap:22px}
 .skill-group h3{font-size:14px;font-weight:500;color:var(--muted);margin:0 0 10px}
 
-.projects{display:grid;gap:16px}
+.projects{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .project{border:1px solid var(--line);border-radius:14px;padding:22px}
 .project h3{margin:0 0 6px;font-size:18px;font-weight:600;letter-spacing:-.01em}
 .project p{margin:0 0 14px;color:var(--muted);font-size:15px}
@@ -210,16 +210,24 @@ html{scroll-behavior:smooth}
 .project .features{margin:0 0 4px;padding-left:18px;color:var(--muted);font-size:15px}
 .project .features li{margin:4px 0}
 .project .note{font-size:13px;margin:14px 0 0}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
 .shots a{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:opacity .2s}
 .shots a:hover{opacity:.85}
 .shots a.wide{grid-column:1/-1}
 .shots img{display:block;width:100%;height:auto}
 .shots a:not(.wide) img{aspect-ratio:16/10;object-fit:cover;object-position:top}
-@media(max-width:640px){.shots{grid-template-columns:1fr}}
 
 /* ---- Galeria com três capturas ---- */
-.shots.three{grid-template-columns:repeat(3,1fr)}
-.shots.three a img{aspect-ratio:1/1;object-fit:cover;object-position:top left}
+.shots.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shots.three a img{aspect-ratio:auto}
 .project .features strong{color:var(--fg);font-weight:500}
-@media(max-width:640px){.shots.three{grid-template-columns:1fr}}
+#contato a{overflow-wrap:anywhere}
+@media(max-width:640px){
+    .shots,.shots.three{grid-template-columns:minmax(0,1fr)}
+    .row{flex-direction:column;gap:2px}
+    .project{padding:18px}
+    .hero{padding:48px 0}
+    .hero-top{gap:14px}
+    .hero-top .tag{font-size:12px}
+    .cta .btn{padding:11px 16px}
+}

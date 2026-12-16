@@ -3,99 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Portfólio de Matheus Aguiar: suporte de TI, sistemas e automação com Python e IA.">
 <title>Matheus Aguiar — Portfólio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <header>
-    <a class="logo" href="#topo">Matheus Aguiar</a>
-    <nav aria-label="Principal">
-      <a href="#projetos">Projetos</a>
+    <div class="logo">Matheus</div>
+    <nav>
       <a href="#sobre">Sobre</a>
       <a href="#habilidades">Habilidades</a>
       <a href="#experiencia">Experiência</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
     </nav>
-    <a class="btn small" href="#contato">Entrar em contato</a>
   </header>
 
-  <main id="topo">
+  <main>
     <div class="hero">
-      <div class="hero-text">
-        <p class="pill"><i></i>Disponível para novos desafios</p>
-        <h1>Melhoria de processos<br><span>e automatização.</span></h1>
-        <p class="lead">Profissional de suporte de TI com foco em sistemas, automação e atendimento remoto.</p>
-        <div class="cta">
-          <a class="btn" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
-          <a class="btn ghost" href="#contato">Fale comigo</a>
-        </div>
+      <div class="hero-top">
+        <img class="avatar" src="foto.jpg" alt="Foto de Matheus Aguiar">
+        <p class="tag">Suporte de TI · Disponível para novos desafios</p>
       </div>
-      <figure class="portrait">
-        <img src="foto.jpg" alt="Foto de Matheus Aguiar">
-        <figcaption>Matheus Aguiar · Cassol Pré-Fabricados</figcaption>
-      </figure>
+      <h1>Melhoria de processos<br><span>e automatização.</span></h1>
+      <p class="lead">Profissional de suporte de TI com foco em sistemas, automação e atendimento remoto.</p>
+      <div class="cta">
+        <a class="btn" href="#contato">Entrar em contato</a>
+        <a class="btn ghost" href="#projetos">Ver projetos</a>
+      </div>
     </div>
 
-    <section id="projetos">
-      <h2 class="eyebrow">Projetos em destaque</h2>
-      <div class="cards">
-        <article class="project">
-          <h3>Carga 3D</h3>
-          <p class="subtitle">Planejamento de cargas para transporte rodoviário</p>
-          <p>Aplicação que simula o carregamento de caminhões a partir das medidas da caçamba, das dimensões das caixas e do limite de peso do veículo.</p>
-          <div class="tags"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Streamlit</span><span>Plotly</span><span>SQLite</span><span>openpyxl</span><span>ReportLab</span><span>openrouteservice</span><span>OpenAI Codex</span></div>
-          <details>
-            <summary>Ver funcionalidades e capturas</summary>
-            <ul class="features">
-              <li>Planejamento automático e manual, com validação de encaixe e de peso</li>
-              <li>Vista 2D e 3D com indicadores de peso, ocupação e distribuição por eixo</li>
-              <li>Importação de pedidos em CSV ou Excel e ordem de entrega por paradas</li>
-              <li>Rotas para caminhão com distância e tempo estimado</li>
-              <li>Romaneio em PDF e histórico de planos por conta de usuário</li>
-            </ul>
-            <p class="note">O OpenAI Codex foi usado como apoio na implementação, na revisão do código e nos testes.</p>
-            <div class="shots">
-              <a class="wide" href="img/carga3d-planejador.jpg" target="_blank" rel="noopener"><img src="img/carga3d-planejador.jpg" alt="Tela do planejador de carga com modelos de caixa, dados da caçamba e vista 3D da carga" loading="lazy"></a>
-              <a href="img/carga3d-vista-3d.jpg" target="_blank" rel="noopener"><img src="img/carga3d-vista-3d.jpg" alt="Vista 3D da carga com camadas coloridas e ajustes do arranjo" loading="lazy"></a>
-              <a href="img/carga3d-rota.jpg" target="_blank" rel="noopener"><img src="img/carga3d-rota.jpg" alt="Tela de rota de entrega com mapa e resumo da carga planejada" loading="lazy"></a>
-            </div>
-          </details>
-        </article>
-
-        <article class="project">
-          <h3>Gerador de Documentos</h3>
-          <p class="subtitle">Automação de documentos de rotina do suporte de TI</p>
-          <p>Programa em Python com interface gráfica que dispensa abrir o Word ou o PowerPoint, trocar os dados à mão e exportar o PDF. Basta digitar as informações: ele preenche o modelo original e gera um PDF idêntico a ele.</p>
-          <div class="tags"><span>Python</span><span>Interface gráfica</span><span>Modelos Word e PowerPoint</span><span>Geração de PDF</span><span>Claude Code</span></div>
-          <details>
-            <summary>Ver funcionalidades e capturas</summary>
-            <ul class="features">
-              <li><strong>Termo de comodato de notebook:</strong> o nome é digitado uma vez e aparece no texto e na linha de assinatura</li>
-              <li><strong>PDF de boas-vindas:</strong> usa só o primeiro nome na saudação, monta o login de máquina e o e-mail corporativo, com prévia antes de gerar</li>
-              <li><strong>Termo de celular:</strong> dados do colaborador, do equipamento e do responsável pela entrega, com acessórios em caixas de seleção</li>
-            </ul>
-            <p class="note">O Claude Code foi usado no desenvolvimento do programa.</p>
-            <div class="shots three">
-              <a href="img/gerador-comodato.jpg" target="_blank" rel="noopener"><img src="img/gerador-comodato.jpg" alt="Aba Termo de Comodato do Gerador de Documentos, com campos de colaborador e equipamento" loading="lazy"></a>
-              <a href="img/gerador-boas-vindas.jpg" target="_blank" rel="noopener"><img src="img/gerador-boas-vindas.jpg" alt="Aba Boas-Vindas do Gerador de Documentos, com nome, usuário e prévia da saudação" loading="lazy"></a>
-              <a href="img/gerador-celular.jpg" target="_blank" rel="noopener"><img src="img/gerador-celular.jpg" alt="Aba Termo de Celular do Gerador de Documentos, com dados do colaborador e do equipamento" loading="lazy"></a>
-            </div>
-          </details>
-        </article>
-      </div>
-    </section>
-
-    <section id="sobre">
-      <h2 class="eyebrow">Sobre</h2>
-      <p class="about">Sou técnico de suporte de TI na Cassol Pré-Fabricados. Comecei como estagiário e hoje atuo com suporte, sistemas e automação, criando ferramentas com código e IA para reduzir trabalho repetitivo no dia a dia da equipe.</p>
+    <section id="sobre" class="about">
+      <h2>Sobre</h2>
+      <p>Sou técnico de suporte de TI na Cassol Pré-Fabricados. Comecei como estagiário e hoje atuo com suporte, sistemas e automação, criando ferramentas com código e IA para reduzir trabalho repetitivo no dia a dia da equipe.</p>
     </section>
 
     <section id="habilidades">
-      <h2 class="eyebrow">Habilidades</h2>
+      <h2>Habilidades</h2>
       <div class="skill-groups">
         <div class="skill-group">
           <h3>Suporte e infraestrutura</h3>
@@ -135,19 +79,68 @@
     </section>
 
     <section id="experiencia">
-      <h2 class="eyebrow">Experiência</h2>
-      <div class="card-list">
+      <h2>Experiência</h2>
+      <div>
         <div class="row"><span>Técnico de Suporte · Cassol Pré-Fabricados</span><small>10/2026 — Hoje</small></div>
         <div class="row"><span>Estagiário de TI · Cassol Pré-Fabricados</span><small>07/2026 — 09/2026</small></div>
       </div>
     </section>
 
-    <section id="contato">
-      <h2 class="eyebrow">Contato</h2>
-      <div class="contact">
-        <p>Vamos conversar? Me escreva e respondo assim que possível.</p>
-        <a class="btn" href="mailto:matheuspcaguiardacosta@gmail.com">matheuspcaguiardacosta@gmail.com</a>
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="projects">
+        <article class="project featured">
+          <h3>Carga 3D</h3>
+          <p class="subtitle">Planejamento de cargas para transporte rodoviário</p>
+          <p>Aplicação que simula o carregamento de caminhões a partir das medidas da caçamba, das dimensões das caixas e do limite de peso do veículo.</p>
+          <ul class="features">
+            <li>Planejamento automático e manual, com validação de encaixe e de peso</li>
+            <li>Vista 2D e 3D com indicadores de peso, ocupação e distribuição por eixo</li>
+            <li>Importação de pedidos em CSV ou Excel e ordem de entrega por paradas</li>
+            <li>Rotas para caminhão com distância e tempo estimado</li>
+            <li>Romaneio em PDF e histórico de planos por conta de usuário</li>
+          </ul>
+          <h4>Linguagens</h4>
+          <div class="skills"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+          <h4>Ferramentas e bibliotecas</h4>
+          <div class="skills"><span>Streamlit</span><span>Plotly</span><span>SQLite</span><span>openpyxl</span><span>ReportLab</span><span>openrouteservice</span><span>OpenAI Codex</span></div>
+          <p class="note">O OpenAI Codex foi usado como apoio na implementação, na revisão do código e nos testes.</p>
+          <div class="shots">
+            <a class="wide" href="img/carga3d-planejador.jpg" target="_blank" rel="noopener"><img src="img/carga3d-planejador.jpg" alt="Tela do planejador de carga com modelos de caixa, dados da caçamba e vista 3D da carga" loading="lazy"></a>
+            <a href="img/carga3d-vista-3d.jpg" target="_blank" rel="noopener"><img src="img/carga3d-vista-3d.jpg" alt="Vista 3D da carga com camadas coloridas e ajustes do arranjo" loading="lazy"></a>
+            <a href="img/carga3d-rota.jpg" target="_blank" rel="noopener"><img src="img/carga3d-rota.jpg" alt="Tela de rota de entrega com mapa e resumo da carga planejada" loading="lazy"></a>
+          </div>
+        </article>
+        <article class="project featured">
+          <h3>Gerador de Documentos</h3>
+          <p class="subtitle">Automação de documentos de rotina do suporte de TI</p>
+          <p>Programa em Python com interface gráfica que dispensa abrir o Word ou o PowerPoint, trocar os dados à mão e exportar o PDF. Basta digitar as informações: ele preenche o modelo original e gera um PDF idêntico a ele.</p>
+          <ul class="features">
+            <li><strong>Termo de comodato de notebook:</strong> o nome é digitado uma vez e aparece no texto e na linha de assinatura</li>
+            <li><strong>PDF de boas-vindas:</strong> usa só o primeiro nome na saudação, monta o login de máquina e o e-mail corporativo, com prévia antes de gerar</li>
+            <li><strong>Termo de celular:</strong> dados do colaborador, do equipamento e do responsável pela entrega, com acessórios em caixas de seleção</li>
+          </ul>
+          <h4>Linguagem</h4>
+          <div class="skills"><span>Python</span></div>
+          <h4>Ferramentas</h4>
+          <div class="skills"><span>Interface gráfica</span><span>Modelos Word e PowerPoint</span><span>Geração de PDF</span><span>Claude Code</span></div>
+          <p class="note">O Claude Code foi usado no desenvolvimento do programa.</p>
+          <div class="shots three">
+            <a href="img/gerador-comodato.jpg" target="_blank" rel="noopener"><img src="img/gerador-comodato.jpg" alt="Aba Termo de Comodato do Gerador de Documentos, com campos de colaborador e equipamento" loading="lazy"></a>
+            <a href="img/gerador-boas-vindas.jpg" target="_blank" rel="noopener"><img src="img/gerador-boas-vindas.jpg" alt="Aba Boas-Vindas do Gerador de Documentos, com nome, usuário e prévia da saudação" loading="lazy"></a>
+            <a href="img/gerador-celular.jpg" target="_blank" rel="noopener"><img src="img/gerador-celular.jpg" alt="Aba Termo de Celular do Gerador de Documentos, com dados do colaborador e do equipamento" loading="lazy"></a>
+          </div>
+        </article>
+        <article class="project soon">
+          <h3>Próximo projeto</h3>
+          <p>Espaço reservado. Troque este texto pelo nome e pela descrição do próximo projeto.</p>
+        </article>
       </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p style="margin:0">Vamos conversar? <a href="mailto:matheuspcaguiardacosta@gmail.com" style="color:var(--accent)">matheuspcaguiardacosta@gmail.com</a></p>
     </section>
   </main>
 

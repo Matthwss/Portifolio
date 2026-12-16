@@ -3,44 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Matheus Aguiar — Suporte de TI e automação com Python</title>
-<meta name="description" content="Portfólio de Matheus Aguiar. Conheça meus projetos em Python para controle de estoque, planejamento de cargas e análise de dados.">
+<meta name="description" content="Portfólio de Matheus Aguiar: suporte de TI, sistemas e automação com Python e IA.">
+<title>Matheus Aguiar — Portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="logo">Matheus</div>
-    <nav aria-label="Navegação principal">
+    <a class="logo" href="#topo">Matheus Aguiar</a>
+    <nav aria-label="Principal">
+      <a href="#projetos">Projetos</a>
       <a href="#sobre">Sobre</a>
       <a href="#habilidades">Habilidades</a>
       <a href="#experiencia">Experiência</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#contato">Contato</a>
     </nav>
+    <a class="btn small" href="#contato">Entrar em contato</a>
   </header>
 
-  <main>
+  <main id="topo">
     <div class="hero">
-      <div class="hero-top">
-        <img class="avatar" src="foto.jpg" alt="Foto de Matheus Aguiar">
-        <p class="tag">Matheus Aguiar · Disponível para novos desafios</p>
+      <div class="hero-text">
+        <p class="pill"><i></i>Disponível para novos desafios</p>
+        <h1>Melhoria de processos<br><span>e automatização.</span></h1>
+        <p class="lead">Profissional de suporte de TI com foco em sistemas, automação e atendimento remoto.</p>
+        <div class="cta">
+          <a class="btn" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="#contato">Fale comigo</a>
+        </div>
       </div>
-      <h1>Suporte de TI<br><span>e automação com Python</span></h1>
-      <p class="lead">Atendo usuários, dou suporte a sistemas e desenvolvo ferramentas para controlar equipamentos e automatizar a geração de documentos.</p>
-      <div class="cta">
-        <a class="btn" href="#projetos">Ver projetos</a>
-        <a class="btn ghost" href="#contato">Entrar em contato</a>
-      </div>
+      <figure class="portrait">
+        <img src="foto.jpg" alt="Foto de Matheus Aguiar">
+        <figcaption>Matheus Aguiar · Cassol Pré-Fabricados</figcaption>
+      </figure>
     </div>
 
-    <section id="sobre" class="about">
-      <h2>Sobre</h2>
-      <p>Sou técnico de suporte de TI na Cassol Pré-Fabricados. Comecei como estagiário e hoje atuo com suporte, sistemas e automação, criando ferramentas com código e IA para reduzir trabalho repetitivo no dia a dia da equipe.</p>
+    <section id="projetos">
+      <h2 class="eyebrow">Projetos em destaque</h2>
+      <div class="cards">
+        <article class="project">
+          <h3>Carga 3D</h3>
+          <p class="subtitle">Planejamento de cargas para transporte rodoviário</p>
+          <p>Aplicação que simula o carregamento de caminhões a partir das medidas da caçamba, das dimensões das caixas e do limite de peso do veículo.</p>
+          <div class="tags"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Streamlit</span><span>Plotly</span><span>SQLite</span><span>openpyxl</span><span>ReportLab</span><span>openrouteservice</span><span>OpenAI Codex</span></div>
+          <details>
+            <summary>Ver funcionalidades e capturas</summary>
+            <ul class="features">
+              <li>Planejamento automático e manual, com validação de encaixe e de peso</li>
+              <li>Vista 2D e 3D com indicadores de peso, ocupação e distribuição por eixo</li>
+              <li>Importação de pedidos em CSV ou Excel e ordem de entrega por paradas</li>
+              <li>Rotas para caminhão com distância e tempo estimado</li>
+              <li>Romaneio em PDF e histórico de planos por conta de usuário</li>
+            </ul>
+            <p class="note">O OpenAI Codex foi usado como apoio na implementação, na revisão do código e nos testes.</p>
+            <div class="shots">
+              <a class="wide" href="img/carga3d-planejador.jpg" target="_blank" rel="noopener"><img src="img/carga3d-planejador.jpg" alt="Tela do planejador de carga com modelos de caixa, dados da caçamba e vista 3D da carga" loading="lazy"></a>
+              <a href="img/carga3d-vista-3d.jpg" target="_blank" rel="noopener"><img src="img/carga3d-vista-3d.jpg" alt="Vista 3D da carga com camadas coloridas e ajustes do arranjo" loading="lazy"></a>
+              <a href="img/carga3d-rota.jpg" target="_blank" rel="noopener"><img src="img/carga3d-rota.jpg" alt="Tela de rota de entrega com mapa e resumo da carga planejada" loading="lazy"></a>
+            </div>
+          </details>
+        </article>
+
+        <article class="project">
+          <h3>Gerador de Documentos</h3>
+          <p class="subtitle">Automação de documentos de rotina do suporte de TI</p>
+          <p>Programa em Python com interface gráfica que dispensa abrir o Word ou o PowerPoint, trocar os dados à mão e exportar o PDF. Basta digitar as informações: ele preenche o modelo original e gera um PDF idêntico a ele.</p>
+          <div class="tags"><span>Python</span><span>Interface gráfica</span><span>Modelos Word e PowerPoint</span><span>Geração de PDF</span><span>Claude Code</span></div>
+          <details>
+            <summary>Ver funcionalidades e capturas</summary>
+            <ul class="features">
+              <li><strong>Termo de comodato de notebook:</strong> o nome é digitado uma vez e aparece no texto e na linha de assinatura</li>
+              <li><strong>PDF de boas-vindas:</strong> usa só o primeiro nome na saudação, monta o login de máquina e o e-mail corporativo, com prévia antes de gerar</li>
+              <li><strong>Termo de celular:</strong> dados do colaborador, do equipamento e do responsável pela entrega, com acessórios em caixas de seleção</li>
+            </ul>
+            <p class="note">O Claude Code foi usado no desenvolvimento do programa.</p>
+            <div class="shots three">
+              <a href="img/gerador-comodato.jpg" target="_blank" rel="noopener"><img src="img/gerador-comodato.jpg" alt="Aba Termo de Comodato do Gerador de Documentos, com campos de colaborador e equipamento" loading="lazy"></a>
+              <a href="img/gerador-boas-vindas.jpg" target="_blank" rel="noopener"><img src="img/gerador-boas-vindas.jpg" alt="Aba Boas-Vindas do Gerador de Documentos, com nome, usuário e prévia da saudação" loading="lazy"></a>
+              <a href="img/gerador-celular.jpg" target="_blank" rel="noopener"><img src="img/gerador-celular.jpg" alt="Aba Termo de Celular do Gerador de Documentos, com dados do colaborador e do equipamento" loading="lazy"></a>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2 class="eyebrow">Sobre</h2>
+      <p class="about">Sou técnico de suporte de TI na Cassol Pré-Fabricados. Comecei como estagiário e hoje atuo com suporte, sistemas e automação, criando ferramentas com código e IA para reduzir trabalho repetitivo no dia a dia da equipe.</p>
     </section>
 
     <section id="habilidades">
-      <h2>Habilidades</h2>
+      <h2 class="eyebrow">Habilidades</h2>
       <div class="skill-groups">
         <div class="skill-group">
           <h3>Suporte e infraestrutura</h3>
@@ -61,9 +116,9 @@
           </div>
         </div>
         <div class="skill-group">
-          <h3>Dados e infraestrutura</h3>
+          <h3>Banco de dados e infraestrutura de software</h3>
           <div class="skills">
-            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>SQLite</span>
+            <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>Banco de dados</span>
             <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>SQL</span>
             <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" width="16" height="16" loading="lazy" onerror="this.remove()">Docker</span>
           </div>
@@ -80,62 +135,23 @@
     </section>
 
     <section id="experiencia">
-      <h2>Experiência</h2>
-      <div>
+      <h2 class="eyebrow">Experiência</h2>
+      <div class="card-list">
         <div class="row"><span>Técnico de Suporte · Cassol Pré-Fabricados</span><small>10/2026 — Hoje</small></div>
         <div class="row"><span>Estagiário de TI · Cassol Pré-Fabricados</span><small>07/2026 — 09/2026</small></div>
       </div>
     </section>
 
-    <section id="projetos">
-      <h2>Projetos</h2>
-      <div class="projects">
-        <article class="project featured" id="carga-3d">
-          <h3>Carga 3D</h3>
-          <p class="subtitle">Planejamento de cargas para transporte rodoviário</p>
-          <p>Aplicação que simula o carregamento de caminhões a partir das medidas da caçamba, das dimensões das caixas e do limite de peso do veículo.</p>
-          <ul class="features">
-            <li>Planejamento automático e manual, com validação de encaixe e de peso</li>
-            <li>Vista 2D e 3D com indicadores de peso, ocupação e distribuição por eixo</li>
-            <li>Importação de pedidos em CSV ou Excel e ordem de entrega por paradas</li>
-            <li>Rotas para caminhão com distância e tempo estimado</li>
-            <li>Romaneio em PDF e histórico de planos por conta de usuário</li>
-          </ul>
-          <h4>Linguagens</h4>
-          <div class="skills"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
-          <h4>Ferramentas e bibliotecas</h4>
-          <div class="skills"><span>Streamlit</span><span>Plotly</span><span>SQLite</span><span>openpyxl</span><span>ReportLab</span><span>openrouteservice</span><span>OpenAI Codex</span></div>
-          <p class="note">O OpenAI Codex foi usado como apoio na implementação, na revisão do código e nos testes.</p>
-          <div class="shots">
-            <a class="wide" href="carga3d-planejador.jpg" target="_blank" rel="noopener"><img src="carga3d-planejador.jpg" alt="Tela do planejador de carga com modelos de caixa, dados da caçamba e vista 3D da carga" loading="lazy"></a>
-            <a href="carga3d-vista-3d.jpg" target="_blank" rel="noopener"><img src="carga3d-vista-3d.jpg" alt="Vista 3D da carga com camadas coloridas e ajustes do arranjo" loading="lazy"></a>
-            <a href="carga3d-rota.jpg" target="_blank" rel="noopener"><img src="carga3d-rota.jpg" alt="Tela de rota de entrega com mapa e resumo da carga planejada" loading="lazy"></a>
-          </div>
-        </article>
-        <article class="project" id="estoque">
-          <h3>Controle de estoque de equipamentos</h3>
-          <p class="subtitle">Aplicativo de desktop para registrar entradas e consultar saldos</p>
-          <p>Quando chegam novos equipamentos, a equipe pode localizar o item pelo nome ou código, informar a quantidade recebida e conferir o saldo atualizado na mesma tela. O aplicativo salva os dados em um banco local.</p>
-          <div class="skills"><span>Python</span><span>Tkinter</span><span>SQLite</span></div>
-          <a class="link" href="https://github.com/Matthwss/inventory-system">Ver código e exemplo de entrada no GitHub <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project" id="regressao">
-          <h3>Regressão linear simples</h3>
-          <p class="subtitle">Visualização e previsão a partir de pares de dados</p>
-          <p>O programa recebe pares de valores pelo terminal, ajusta uma reta e mostra os pontos e a reta no mesmo gráfico. A equação e o R² ajudam a interpretar o ajuste antes de estimar um novo valor.</p>
-          <div class="skills"><span>Python</span><span>NumPy</span><span>scikit-learn</span><span>Matplotlib</span></div>
-          <a class="link" href="https://github.com/Matthwss/Regress-o-linear-em-python">Ver código e exemplo de previsão no GitHub <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-    </section>
-
     <section id="contato">
-      <h2>Contato</h2>
-      <p style="margin:0">Vamos conversar? <a href="mailto:matheuspcaguiardacosta@gmail.com" style="color:var(--accent)">matheuspcaguiardacosta@gmail.com</a></p>
+      <h2 class="eyebrow">Contato</h2>
+      <div class="contact">
+        <p>Vamos conversar? Me escreva e respondo assim que possível.</p>
+        <a class="btn" href="mailto:matheuspcaguiardacosta@gmail.com">matheuspcaguiardacosta@gmail.com</a>
+      </div>
     </section>
   </main>
 
-  <footer><span>© Matheus Aguiar</span><span><a href="https://github.com/Matthwss">GitHub</a></span></footer>
+  <footer><span>© Matheus Aguiar</span><span><a href="#">LinkedIn</a> · <a href="https://github.com/Matthwss">GitHub</a></span></footer>
 </div>
 </body>
 </html>
